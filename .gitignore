@@ -57,7 +57,8 @@ mlruns/
 wandb/
 runs/
 
-# Reports generated locally (keep tracked markdown; ignore binary dumps)
+# Reports generated locally (markdown + figures stay untracked)
+reports/*.md
 reports/figures/*
 !reports/figures/.gitkeep
 

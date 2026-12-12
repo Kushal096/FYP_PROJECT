@@ -51,6 +51,4 @@ jupyter notebook notebooks/01_lendingclub_eda.ipynb
 
 - `src/data/lendingclub.py` — reusable LendingClub inspection, target mapping, filtering, and Core 24 feature preparation
 - `notebooks/01_lendingclub_eda.ipynb` — summary-only LendingClub first-check notebook calling `src/data/lendingclub.py`
-- `reports/lendingclub_first_check.md` — verified summary tables, counts, missingness, cohort breakdown, and caveats
 - `tests/` — unit tests for target rules, feature derivations, and leakage exclusions
-- `docs/` — pilot decision criteria, dataset licence log, and platform-layer documentation
