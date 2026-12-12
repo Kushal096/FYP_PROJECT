@@ -1,0 +1,74 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local datasets (keep folder structure via .gitkeep)
+data/raw/lendingclub/*
+!data/raw/lendingclub/.gitkeep
+data/raw/bondora/*
+!data/raw/bondora/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Common large data formats anywhere
+*.csv
+*.csv.gz
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model / experiment outputs (top-level only; keep src/models/)
+/models/
+*.pt
+*.pth
+*.onnx
+mlruns/
+wandb/
+runs/
+
+# Reports generated locally (keep tracked markdown; ignore binary dumps)
+reports/figures/*
+!reports/figures/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Claude / Cursor local
+.claude/
