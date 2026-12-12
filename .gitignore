@@ -74,5 +74,8 @@ Thumbs.db
 # Local project docs (not pushed)
 docs/
 
+# Local unit tests (not pushed)
+tests/
+
 # Claude / Cursor local
 .claude/
