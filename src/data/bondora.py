@@ -365,7 +365,7 @@ def _bucket_label_from_mapped(val: float) -> str:
 def summarize_status_default_outcomes(
     status: pd.Series, default_date: pd.Series
 ) -> pd.DataFrame:
-    """Return Status × DefaultDate counts with bucket labels for both target definitions."""
+    """Return Status x DefaultDate counts with bucket labels for both target definitions."""
     status_norm = _normalize_status_series(status)
     status_label = status_norm.fillna("<MISSING>")
     default_present = _is_present(default_date)
